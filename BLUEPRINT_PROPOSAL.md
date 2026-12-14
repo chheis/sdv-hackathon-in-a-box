@@ -1,8 +1,5 @@
 # SDV Blueprint Proposal: Hackathon-in-a-Box
 
-> **Status:** Revised December 2026 to match the `score-middleware-integration` branch (state of 20 Nov 2026).
-> The reference implementation runs on two Raspberry Pi 5 boards and integrates Eclipse S-CORE, Eclipse KUKSA, Eclipse Velocitas and the Eclipse AutoWRX SDV Runtime / digital.auto Playground.
-
 ## Overview
 
 We propose a new Eclipse SDV Blueprint named "Hackathon-in-a-Box". It lets local communities, meetup organizers and Eclipse SDV member teams set up and run Software Defined Vehicle (SDV) hackathons with little effort and a shared technical baseline.
